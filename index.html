@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Hermanpedia - Memorial Reflexivo</title>
+    <style>
+        /* --- ESTRUTURA PARA 1920px --- */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Alegreya', Georgia, serif;
+            background-color: #012e34;
+            color: #e0e0e0;
+            display: flex;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Colunas Laterais Fixas */
+        .sidebar {
+            width: 350px;
+            background-color: #002226;
+            padding: 25px;
+            overflow-y: auto;
+            flex-shrink: 0;
+            height: 100vh;
+        }
+        .left-bar { border-right: 1px solid #1a4f56; }
+        .right-bar { border-left: 1px solid #1a4f56; }
+
+        /* Coluna Central com IFRAME */
+        .main-content {
+            flex: 1;
+            background-color: #012e34;
+            max-width: 1220px;
+        }
+        /* O Iframe (o "miolo" rolável) */
+        #conteudo-central {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: transparent;
+        }
+
+        /* Estilização de Menus */
+        .nav-section { margin-bottom: 25px; }
+        .nav-section h3 { font-size: 0.9rem; text-transform: uppercase; border-bottom: 1px solid #1a4f56; padding-bottom: 5px; color: #6d9ea3; }
+        ul { list-style: none; padding-left: 0; }
+        li { margin-bottom: 8px; font-size: 1rem; }
+        a { color: #a8d5ba; text-decoration: none; transition: 0.2s; }
+        a:hover { color: #fff; text-decoration: underline; }
+        .sub-item { margin-left: 15px; font-size: 0.9rem; border-left: 1px solid #1a4f56; padding-left: 10px; }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-thumb { background: #1a4f56; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar left-bar">
+        <div style="text-align: center; margin-bottom: 10px;">
+            <img src="images/Hermanpedia_logo.jpg" alt="Hermanpedia Logo" style="max-width: 90%;">
+          
+        </div>
+
+        <nav class="nav-section">
+            <h3>Menu Principal</h3>
+            <ul>
+                <li><a href="motivacoes.html" target="janela_principal">Bem Vindo à Hermanpedia (HOME)</a></li>
+                
+            </ul>
+        </nav>
+
+        <nav class="nav-section">
+            <h3>Multimídia</h3>
+            <ul>
+                <li>Fotos
+                    <ul class="sub-item">
+                        <li><a href="Fotos/pessoais/pessoais.html" target="janela_principal">Pessoais</a></li>
+                        <li><a href="Fotos/com_amigos.html" target="janela_principal">Com Amigos</a></li>
+                        <li><a href="Fotos/ensaios.html" target="janela_principal">Ensaios fotográficos</a></li>
+                    </ul>
+                </li>
+                <li>Vídeos
+                    <ul class="sub-item">
+                        <li><a href="https://www.youtube.com/playlist?list=PLPdbv7IpufTd_cjUmy_dgoprFfBvXWQVE" target="_blank">Playlists no YouTube</a></li>
+                        <li><a href="Videos/axolote.mp4" target="janela_principal">Axolote (Local)</a></li>
+                        </ul>
+                </li>
+            </ul>
+        </nav>
+
+        <nav class="nav-section">
+            <h3>Links Externos</h3>
+            <ul>
+                <li>Redes Sociais
+                    <ul class="sub-item">
+                        <li><a href="https://www.facebook.com/herman.schmitz.br/" target="_blank">Facebook, Instagram, X, etc.</a></li>
+                    </ul>
+                </li>
+                <li>Blogs:
+                    <ul class="sub-item">
+						<li><a href="https://literaturadecozinha.blogspot.com/"
+					    <li><a href="#" target="_blank">Literatura de cozinha</a></li>
+                        <li><a href="#" target="_blank">Marcianos como no cinema</a></li>
+                        <li><a href="#" target="_blank">Grafados</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        <iframe src="motivacoes.html" name="janela_principal" id="conteudo-central"></iframe>
+    </main>
+
+    <aside class="sidebar right-bar">
+        <div class="nav-section">
+            <h3>Verbetes (A-Z)</h3>
+            <ul>
+                <li><a href="verbetes/aluno.html" target="janela_principal">Aluno</a></li>
+                <li><a href="verbetes/astronomia.html" target="janela_principal">Astronomia</a></li>
+                <li><a href="verbetes/bibliotecas.html" target="janela_principal">Bibliotecas</a></li>
+                <li><a href="verbetes/bibliotecario.html" target="janela_principal">Bibliotecário</a></li>
+                <li><a href="verbetes/carnaval.html" target="janela_principal">Carnaval</a></li>
+                <li><a href="verbetes/casas.html" target="janela_principal">Casas</a></li>
+                <li><a href="verbetes/ciencias-sociais-puc.html" target="janela_principal">Ciências Sociais – PUC</a></li>
+                <li><a href="verbetes/discos.html" target="janela_principal">Discos</a></li>
+                <li><a href="verbetes/discotecagem.html" target="janela_principal">Discotecagem</a></li>
+                <li><a href="verbetes/domingos.html" target="janela_principal">Domingos</a></li>
+                <li><a href="verbetes/dona-martha.html" target="janela_principal">Dona Martha (mãe)</a></li>
+                <li><a href="verbetes/dramaturgia.html" target="janela_principal">Dramaturgia</a></li>
+                <li><a href="verbetes/drogas.html" target="janela_principal">Drogas</a></li>
+                <li><a href="verbetes/escrever.html" target="janela_principal">Escrever</a></li>
+                <li><a href="verbetes/familia-schmitz.html" target="janela_principal">Família Schmitz</a></li>
+                <li><a href="verbetes/ficcao-cientifica.html" target="janela_principal">Ficção científica</a></li>
+                <li><a href="verbetes/infancia.html" target="janela_principal">Infância</a></li>
+                <li><a href="verbetes/literatura-pessoal.html" target="janela_principal">Literatura pessoal</a></li>
+                <li><a href="verbetes/londrina-pr.html" target="janela_principal">Londrina-PR</a></li>
+                <li><a href="verbetes/memoria-dos-sentidos.html" target="janela_principal">Memória dos sentidos</a></li>
+                <li><a href="verbetes/misticismo.html" target="janela_principal">Misticismo</a></li>
+                <li><a href="verbetes/musico.html" target="janela_principal">Músico</a></li>
+                <li><a href="verbetes/ocio.html" target="janela_principal">Ócio</a></li>
+                <li><a href="verbetes/radio-caioba-fm.html" target="janela_principal">Rádio Caiobá FM</a></li>
+                <li><a href="verbetes/seminario.html" target="janela_principal">Seminário</a></li>
+                <li><a href="verbetes/sonhos-recorrentes.html" target="janela_principal">Sonhos recorrentes</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-section">
+            <h3>Poemas</h3>
+            <ul>
+                <li><a href="poemas/a-folha-em-branco.html" target="janela_principal">A Folha em Branco</a></li>
+                <li><a href="poemas/as-palavras.html" target="janela_principal">As Palavras</a></li>
+                <li><a href="poemas/a-paranoia.html" target="janela_principal">A Paranoia</a></li>
+                <li><a href="poemas/limusine-do-amor.html" target="janela_principal">Limusine do Amor</a></li>
+                <li><a href="poemas/mas-ja.html" target="janela_principal">Mas Já</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-section">
+            <h3>Contos</h3>
+            <ul>
+                <li><a href="contos/o-clone-de-si-mesmo.html" target="janela_principal">O Clone de Si Mesmo</a></li>
+                <li><a href="contos/capitao-magneto.html" target="janela_principal">Capitão Magneto — O Super Imã</a></li>
+                <li><a href="contos/as-informacoes.html" target="janela_principal">As Informações</a></li>
+                <li><a href="contos/criadores-de-clima.html" target="janela_principal">Criadores de Clima</a></li>
+                <li><a href="contos/a-nave-original.html" target="janela_principal">A Nave Original</a></li>
+            </ul>
+        </div>
+    </aside>
+
+</body>
+</html>
